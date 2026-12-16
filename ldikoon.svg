@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="45mm"
+   height="44.814953mm"
+   viewBox="0 0 45 44.814953"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="ldikoon.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.65477694"
+     inkscape:cx="96.979591"
+     inkscape:cy="356.60999"
+     inkscape:window-width="1920"
+     inkscape:window-height="974"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="-601.73163"
+       y="-30.544752"
+       width="940.77838"
+       height="310.02924"
+       id="rect8" />
+    <filter
+       inkscape:menu-tooltip="In and out glow with a possible offset and colorizable flood"
+       inkscape:menu="Shadows and Glows"
+       inkscape:label="Cutout Glow"
+       style="color-interpolation-filters:sRGB"
+       id="filter8"
+       x="-0.26864567"
+       y="-0.47230782"
+       width="1.6448972"
+       height="2.1337982">
+      <feOffset
+         dy="3"
+         dx="3"
+         id="feOffset8" />
+      <feGaussianBlur
+         stdDeviation="3"
+         result="blur"
+         id="feGaussianBlur8" />
+      <feFlood
+         flood-color="rgb(0,0,0)"
+         flood-opacity="1"
+         result="flood"
+         id="feFlood8" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite"
+         id="feComposite8" />
+      <feBlend
+         in="blur"
+         in2="composite"
+         mode="normal"
+         id="feBlend8" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-70.049166,-54.77239)">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:19.6233px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:4.08819px;writing-mode:lr-tb;direction:ltr;fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.579429;stroke-miterlimit:2.1;filter:url(#filter8)"
+       x="98.904495"
+       y="63.842018"
+       id="text1"
+       transform="matrix(0.96711503,0,0,1.3244315,-16.904297,0.28779894)"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="stroke-width:0.579428;fill:#00ffff"
+         x="98.904495"
+         y="63.842018">LD</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text8"
+       style="font-weight:bold;font-size:96px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:20px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:2.83465;stroke-miterlimit:2.1" />
+  </g>
+</svg>
