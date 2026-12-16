@@ -9,6 +9,9 @@
    id="svg1"
    sodipodi:docname="ldikoon.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-filename="..\ldikoon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -46,10 +49,10 @@
        inkscape:label="Cutout Glow"
        style="color-interpolation-filters:sRGB"
        id="filter8"
-       x="-0.26864567"
-       y="-0.47230782"
-       width="1.6448972"
-       height="2.1337982">
+       x="-0.26865549"
+       y="-0.47230783"
+       width="1.6449073"
+       height="2.1337983">
       <feOffset
          dy="3"
          dx="3"
@@ -81,22 +84,16 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-70.049166,-54.77239)">
-    <text
-       xml:space="preserve"
-       style="font-weight:bold;font-size:19.6233px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:4.08819px;writing-mode:lr-tb;direction:ltr;fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.579429;stroke-miterlimit:2.1;filter:url(#filter8)"
-       x="98.904495"
-       y="63.842018"
+    <path
+       style="font-weight:bold;font-size:19.6233px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:4.08819px;fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.579428;stroke-miterlimit:2.1;filter:url(#filter8)"
+       d="m 108.88862,63.477914 q -1.13064,0.498248 -3.49732,0.891097 -2.16546,0.364104 -3.55481,0.364104 -2.347512,0 -2.347512,-2.060063 0,0.162889 0.191634,-3.037396 0.249124,-4.158453 0.249124,-9.255912 0,-0.546156 0.373684,-0.929424 0.38327,-0.383267 0.95817,-0.383267 0.5749,0 0.95817,0.383267 0.38327,0.383268 0.38327,0.929424 0,5.107041 -0.25871,9.409219 -0.0862,0.766536 -0.18205,2.347514 2.27086,-0.03833 5.82567,-1.111476 0.22038,-0.06707 0.42159,-0.06707 0.60365,0 0.97733,0.440757 0.33536,0.39285 0.33536,0.881516 0,0.824025 -0.8336,1.197711 z m 7.61425,0.459921 q -0.56532,-0.0096 -0.94859,-0.383268 -0.38327,-0.383267 -0.38327,-0.919842 0,-0.958169 0.0862,-2.874507 0.0958,-1.916338 0.0958,-2.874507 0,-1.063567 -0.0479,-3.190702 -0.0383,-2.127135 -0.0383,-3.190703 0,-0.526993 0.50783,-1.044404 0.50783,-0.526993 1.08273,-0.526993 0.3162,0 1.59056,0.594065 1.48516,0.709045 1.76303,0.79528 2.80744,0.91026 4.79085,2.817017 2.36667,2.27086 2.36667,5.020805 0,1.657632 -0.81444,3.152376 -0.81444,1.523489 -2.23253,2.443331 -1.59056,1.034822 -4.47465,1.034822 -0.69947,0 -1.60973,-0.201215 -1.10189,-0.249124 -1.73428,-0.651555 z m 5.38491,-9.849977 q -0.92943,-0.584483 -3.98599,-1.839684 v 9.485872 q 0.37369,0.239543 0.85278,0.364105 0.48866,0.11498 1.08273,0.11498 2.06964,0 2.97032,-0.574902 0.85277,-0.546156 1.35102,-1.485161 0.50783,-0.939006 0.50783,-1.954665 0,-2.376259 -2.77869,-4.110545 z"
        id="text1"
-       transform="matrix(0.96711503,0,0,1.3244315,-16.904297,0.28779894)"><tspan
-         sodipodi:role="line"
-         id="tspan1"
-         style="stroke-width:0.579428;fill:#00ffff"
-         x="98.904495"
-         y="63.842018">LD</tspan></text>
+       transform="matrix(0.96711503,0,0,1.3244315,-16.904297,0.28779894)"
+       aria-label="LD" />
     <text
        xml:space="preserve"
        transform="scale(0.26458333)"
        id="text8"
-       style="font-weight:bold;font-size:96px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:20px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:2.83465;stroke-miterlimit:2.1" />
+       style="font-weight:bold;font-size:96px;line-height:1;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS Bold';letter-spacing:20px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#00ffff;fill-rule:evenodd;stroke:#000000;stroke-width:2.83465;stroke-miterlimit:2.1" />
   </g>
 </svg>
