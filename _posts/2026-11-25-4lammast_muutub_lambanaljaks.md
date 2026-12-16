@@ -1,7 +1,9 @@
 ---
 layout: post
-title: "4lammast muutub lambanaljaks"
+title: "(Mitte enam)4lammast muutub lambanaljaks"
 ---
+
+## Tähelepanu! Siin olev info ei ole õige! Plaan on muutunud! Vaata uut artiklit!
 
 ## 4lammast vahetab nime.
 
